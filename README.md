@@ -35,6 +35,7 @@ The system features dedicated portals for both city officials and citizens, crea
 -   **Smart Contract Management**: A MongoDB-backed system allows officials to create and manage repair contracts with contractors, including a simulated escrow mechanism for releasing payments based on project milestones.
 
 -   **AI-Powered Assistance**: The platform incorporates a Gemini-powered chatbot for user assistance and a Groq-based engine to generate executive summaries for complex infrastructure reports, aiding in rapid decision-making.
+-   It integrates Generative AI to simplify complaint classification, summarization, and prioritization.
 
 ## System Architecture
 
@@ -326,7 +327,8 @@ VITE_GEMINI_API_KEY=your_gemini_api_key
 
 ## Usage
 
-Once all services are running, you can access the platform through the frontend URL.
+Once all services are running, you can access the platform through the frontend URL. 
+
 
 -   **Login as an Official/Admin**: Use credentials for a user with the `OFFICIAL` or `ADMIN` role in your Supabase `users` table. You will be redirected to the main analytics dashboard at `/analytics`.
 
